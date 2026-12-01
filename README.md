@@ -15,7 +15,7 @@ I design AI experiences from the **product requirements and system architecture*
 Designed a retail recommendation experience around user-controlled preferences, explainability, memory, and correction. The interactive browser demo uses a fictional product catalog and transparent ranking rules. The broader AI product design incorporates proposed computer vision, retrieval-augmented generation, architecture, governance requirements, implementation backlog, and KPIs.
 
 #### 🎀 ModelWatch | LLM Evaluation and Incident Review
-**[✨ Try my interactive ModelWatch dashboard](https://modelwatch-ai-prototype-msk.lovable.app/](https://modelwatchstudiov3.lovable.app)**  
+**[✨ Try my interactive ModelWatch dashboard](https://modelwatchstudiov3.lovable.app/)**
 **[📓 Explore RAG evaluation code and evidence](https://github.com/msb24/modelwatch-rag-monitor)**
 
 Designed an LLM monitoring experience connecting retrieval success, citation mismatch, CSAT, and p95 latency to evidence-based investigation, reviewer assignment, severity, and audit history. Includes synthetic evaluation scenarios and a Python/Jupyter notebook.
